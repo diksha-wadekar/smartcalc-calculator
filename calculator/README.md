@@ -1,16 +1,77 @@
-# React + Vite
+# 🧮 SmartCalc
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+### Professional Scientific Calculation Suite
 
-Currently, two official plugins are available:
+SmartCalc is a modern, responsive scientific calculator web application designed with a professional productivity-focused interface.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+It combines essential arithmetic operations with scientific functions, calculation history, memory controls, keyboard support, and a polished modern UI.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the Oxlint configuration
+- 🧮 Basic arithmetic operations
+- 🔬 Scientific calculation mode
+- 📐 Trigonometric functions
+- √ Square root
+- x² / x³ power calculations
+- xʸ exponentiation
+- π and e constants
+- Logarithmic functions
+- Factorial calculations
+- Percentage calculations
+- 🔄 Sign toggle
+- 💾 Memory operations
+- 🕘 Calculation history
+- ⌨️ Keyboard support
+- 📋 Click-to-copy results
+- 📱 Responsive interface
+- 🌙 Modern dark UI
+- ✨ Glassmorphism-inspired design
+- ⚡ Fast Vite development environment
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+---
+
+## 🛠️ Tech Stack
+
+- React
+- JavaScript
+- CSS3
+- Vite
+- HTML5
+
+---
+
+## 🎯 Project Highlights
+
+SmartCalc was designed to go beyond a traditional calculator by focusing on:
+
+- Clean user experience
+- Visual hierarchy
+- Responsive design
+- Interactive calculation history
+- Scientific computing functionality
+- Keyboard accessibility
+- Modern UI/UX principles
+
+---
+
+## 📂 Project Structure
+
+```text
+smartcalc-calculator/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+├── .gitignore
+└── README.md
