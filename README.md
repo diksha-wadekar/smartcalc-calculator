@@ -1,5 +1,9 @@
 # 🧮 SmartCalc
 
+## 🖥️ Preview
+
+![SmartCalc Preview](src/assets/smartcalc-preview.png)
+
 ### Professional Scientific Calculation Suite
 
 SmartCalc is a modern, responsive scientific calculator web application designed with a professional productivity-focused interface.
